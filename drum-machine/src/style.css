@@ -1,0 +1,67 @@
+body {
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+#drum-machine {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  max-width: 300px;
+  border-radius: 20px;
+  padding: 30px;
+  background: rgba(0,0,0,0.6);
+  box-shadow: 0 0 30px #00ffea, 0 0 60px #00ffea inset;
+}
+
+.drum-pad {
+  width: 80px;
+  height: 80px;
+  margin: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(145deg, #00ffea, #00bcd4);
+  border-radius: 15px;
+  color: #000;
+  font-size: 26px;
+  cursor: pointer;
+  box-shadow: 0 0 15px #00ffea, 0 5px 10px rgba(0,0,0,0.5);
+  transition: all 0.1s ease-in-out;
+  text-shadow: 0 0 5px #fff;
+  user-select: none;
+}
+
+.drum-pad.active {
+  transform: scale(0.95);
+  box-shadow: 0 0 35px #00ffea, 0 0 60px #00ffea inset;
+  background: linear-gradient(145deg, #00bcd4, #00ffea);
+}
+
+#display {
+  width: 100%;
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: rgba(0,0,0,0.4);
+  border-radius: 12px;
+  box-shadow: 0 0 20px #00ffea;
+  text-shadow: 0 0 5px #00ffea;
+}
+
+@media (max-width: 500px) {
+  .drum-pad {
+    width: 60px;
+    height: 60px;
+    font-size: 20px;
+  }
+}
